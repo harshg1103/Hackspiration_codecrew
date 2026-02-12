@@ -1,5 +1,5 @@
 [tool.poetry]
-name = "OnChain-Counter-contracts"
+name = "unifi-contracts"
 version = "0.1.0"
 description = "Algorand smart contracts"
 authors = ["maroti <vaibhavspatre@gmail.com>"]
